@@ -77,7 +77,6 @@ export const ToDo = () => {
             <path d="M20 6 9 17l-5-5" />
           </svg>
           <h1>Your List Starts Here</h1>
-          <p>Add your First Task Above.</p>
         </div>
       </div>
     </div>
